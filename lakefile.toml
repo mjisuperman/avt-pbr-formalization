@@ -1,0 +1,22 @@
+name = "fields_formal"
+version = "0.1.0"
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+path = ".lake/packages/mathlib"
+
+[[lean_lib]]
+name = "fields_formal"
+srcDir = "src"
+
+# Reusable library (independent of the main formalisation file; not a default target).
+[[lean_lib]]
+name = "AVT"
+srcDir = "lib"
