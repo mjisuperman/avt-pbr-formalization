@@ -3,7 +3,7 @@
 Machine-checked Lean 4 companion of the paper
 
 > **Arithmetic Variational Theory and Periodic Block Reduction: Transcendence of
-> Infinite-Dimensional Extremals with Cyclic Block Symmetry**
+> Infinite-Dimensional Extremal Values**
 > (submitted to *Inventiones mathematicae*, December 2026)
 
 ## What is formalized
